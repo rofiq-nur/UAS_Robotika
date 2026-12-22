@@ -1,0 +1,97 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/solids/protos/SolidBox.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.22409307892722277 -0.010285503881370959 -0.9745134685507553 3.230977581581085
+  position 1.1404566074549753 -0.4202189545278267 0.74322668048429
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 2 2
+  floorAppearance PBRAppearance {
+    roughness 1
+    metalness 0
+  }
+}
+E-puck {
+  translation -0.24042916475887 -0.20606635959462308 -6.397098285698156e-05
+  rotation 0.0003136406791118188 0.00045897234245862595 -0.9999998454869446 1.1887654442116131
+  controller "my_controller"
+  turretSlot [
+    DistanceSensor {
+      translation 0.045 0.018 -0.02
+      rotation 0 0 1 0.25
+      name "Sensor_Depan_Kiri"
+      lookupTable [
+        0 1000 0
+        0.1 0 0
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0.045 -0.018 -0.02
+      rotation 0 0 1 -0.25
+      name "Sensor_Depan_Kanan"
+      lookupTable [
+        0 1000 0
+        0.1 0 0
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0.045 0 -0.02
+      name "Sensor_Depan_Tengah"
+      lookupTable [
+        0 1000 0
+        0.1 0 0
+      ]
+      type "infra-red"
+    }
+  ]
+}
+SolidBox {
+  translation -0.34 0.12 0.06
+  size 0.1 0.1 0.1
+}
+SolidBox {
+  translation -0.34 0.69 0.05
+  name "box(1)"
+  size 0.1 0.1 0.1
+}
+SolidBox {
+  translation -0.05 0.27 0.05
+  name "box(2)"
+  size 0.1 0.1 0.1
+}
+SolidBox {
+  translation 0.4 0.69 0.05
+  name "box(3)"
+  size 0.1 0.1 0.1
+}
+SolidBox {
+  translation 0.32 -0.42 0.06
+  rotation 1 0 0 4.692820414042842e-06
+  name "box(4)"
+  size 0.1 0.1 0.1
+}
+SolidBox {
+  translation -0.19 -0.43 0.06
+  name "box(5)"
+  size 0.1 0.1 0.1
+}
+SolidBox {
+  translation -0.61 -0.44 0.0599989
+  rotation 1 0 0 4.6928012867022945e-06
+  name "box(6)"
+  size 0.1 0.1 0.1
+}
