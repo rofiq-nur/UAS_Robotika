@@ -1,7 +1,3 @@
-# UAS ROBOTIKA
-
-Repository ini berisi kumpulan proyek Ujian Akhir Semester (UAS) mata kuliah Robotika menggunakan simulator Webots R2025a dan bahasa pemrograman C.
-
 ## Daftar Proyek
 
 ### Project 1 – Robot Penghindar Rintangan (Obstacle Avoidance)
@@ -46,6 +42,4 @@ UAS_Robotika/
     └── README.md
 ```
 
-## Tujuan
 
-Repository ini dibuat sebagai dokumentasi dan penyimpanan source code, file simulasi Webots, serta laporan dari seluruh proyek UAS Robotika.
