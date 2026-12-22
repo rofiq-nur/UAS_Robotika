@@ -1,0 +1,58 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.22836405267713258 0.004659907456658178 0.9735646587193739 3.1018779029254477
+  position 1.2940246134482791 0.048102741164263385 0.9058382657182185
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  rotation 0 1 0 0
+  floorAppearance PBRAppearance {
+    baseColorMap ImageTexture {
+      url [
+        "line_follower.png"
+      ]
+      repeatS FALSE
+      repeatT FALSE
+    }
+    roughness 1
+    metalness 0
+    textureTransform TextureTransform {
+      scale 0.5 0.5
+    }
+  }
+}
+E-puck {
+  translation 0 0.19 0
+  rotation 0 1 0 0
+  controller "Kontroll"
+  groundSensorsSlot [
+    DistanceSensor {
+      translation 0 0.01 0
+      rotation 0 1 0 1.57
+      name "Sensor_Kanan"
+      type "infra-red"
+    }
+    DistanceSensor {
+      rotation 0 1 0 1.57
+      name "Sensor_Tengah"
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0 -0.01 0
+      rotation 0 1 0 1.57
+      name "Sensor_Kiri"
+      type "infra-red"
+    }
+  ]
+}
